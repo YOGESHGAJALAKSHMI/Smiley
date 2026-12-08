@@ -23,24 +23,18 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
 ```
+index.html
+
 <html>
     <head>
-        <style>
-            body{
-                display: flex;
-                justify-content: center; 
-                align-items: center;     
-                height: 100vh;           
-                margin: 0;
-            }
-        </style>
+        <title>Canvas Example</title>
     </head>
   <body>
     <canvas id="myCanvas" width="300" height="300"></canvas>
 
     <script>
-      let canvas = document.getElementById("myCanvas");
-      let ctx = canvas.getContext("2d");
+      const canvas = document.getElementById("myCanvas");
+      const ctx = canvas.getContext("2d");
 
       ctx.beginPath();
       ctx.arc(150, 150, 100, 0, 2 * Math.PI);
@@ -63,16 +57,23 @@ Validate the HTML and CSS code and execute the web application in Localhost.
       ctx.strokeStyle = "black";
       ctx.lineWidth = 5;
       ctx.stroke();
+
+      ctx.font = "bold 20px Arial";
+      ctx.fillStyle = "black";
+      ctx.textAlign = "center";
+      ctx.fillText("YOGESH", 150, 280);
     </script>
   </body>
 </html>
+
+
 ```
 
 
-
-
 ## OUTPUT
-![alt text](image-1.png)
+
+![alt text](<smile/myapp/static/Screenshot 2026-12-08 104513.png>)
+![alt text](<smile/myapp/static/Screenshot 2026-12-08 104539.png>)
 
 
 ## RESULT
